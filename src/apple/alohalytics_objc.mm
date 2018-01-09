@@ -1,7 +1,7 @@
 /*******************************************************************************
 The MIT License (MIT)
 
-Copyright (c) 2015 Alexander Zolotarev <me@alex.bio> from Minsk, Belarus
+Copyright (c) 2015 Alexander Borsuk <me@alex.bio> from Minsk, Belarus
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -205,6 +205,23 @@ static void LogSystemInformation(NSString * userAgent) {
   }
 }
 #endif  // TARGET_OS_IPHONE
+
+// Returns <unique id, true if it's the very-first app launch>.
+static std::pair<std::string, bool> InstallationId() {
+  bool firstLaunch = false;
+  NSUserDefaults * ud = [NSUserDefaults standardUserDefaults];
+  NSString * installationId = [ud stringForKey:kAlohalyticsInstallationId];
+  if (installationId == nil) {
+    CFUUIDRef uuid = CFUUIDCreate(kCFAllocatorDefault);
+    // All iOS IDs start with I:
+    installationId = [@"I:" stringByAppendingString:(NSString *)CFBridgingRelease(CFUUIDCreateString(kCFAllocatorDefault, uuid))];
+    CFRelease(uuid);
+    [ud setValue:installationId forKey:kAlohalyticsInstallationId];
+    [ud synchronize];
+    firstLaunch = true;
+  }
+  return std::make_pair([installationId UTF8String], firstLaunch);
+}
 
 // Returns path to store statistics files.
 static std::string StoragePath() {

@@ -1,7 +1,7 @@
 /*******************************************************************************
  The MIT License (MIT)
 
- Copyright (c) 2015 Alexander Zolotarev <me@alex.bio> from Minsk, Belarus
+ Copyright (c) 2015 Alexander Borsuk <me@alex.bio> from Minsk, Belarus
 
  Permission is hereby granted, free of charge, to any person obtaining a copy
  of this software and associated documentation files (the "Software"), to deal
@@ -25,8 +25,8 @@
 #ifndef ALOHALYTICS_H
 #define ALOHALYTICS_H
 
-#include "location.h"
-#include "messages_queue.h"
+#include "src/location.h"
+#include "src/messages_queue.h"
 
 #include <string>
 #include <map>

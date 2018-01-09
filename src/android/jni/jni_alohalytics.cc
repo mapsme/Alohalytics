@@ -1,7 +1,7 @@
 /*******************************************************************************
 The MIT License (MIT)
 
-Copyright (c) 2015 Alexander Zolotarev <me@alex.bio> from Minsk, Belarus
+Copyright (c) 2015 Alexander Borsuk <me@alex.bio> from Minsk, Belarus
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -28,9 +28,9 @@ SOFTWARE.
 #include <stdexcept>
 #include <string>
 
-#include "../../alohalytics.h"
-#include "../../http_client.h"
-#include "../../logger.h"
+#include "src/alohalytics.h"
+#include "src/http_client.h"
+#include "src/logger.h"
 
 using std::string;
 using std::unique_ptr;

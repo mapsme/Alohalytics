@@ -1,7 +1,7 @@
 /*******************************************************************************
  The MIT License (MIT)
 
- Copyright (c) 2015 Alexander Zolotarev <me@alex.bio> from Minsk, Belarus
+ Copyright (c) 2015 Alexander Borsuk <me@alex.bio> from Minsk, Belarus
 
  Permission is hereby granted, free of charge, to any person obtaining a copy
  of this software and associated documentation files (the "Software"), to deal
@@ -54,9 +54,9 @@
 #include <fcgiapp.h>
 #include <fcgio.h>
 
-#include "../src/logger.h"
+#include "src/logger.h"
 
-#include "statistics_receiver.h"
+#include "server/statistics_receiver.h"
 
 using namespace std;
 

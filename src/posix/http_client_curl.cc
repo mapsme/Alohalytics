@@ -1,7 +1,7 @@
 /*******************************************************************************
  The MIT License (MIT)
 
- Copyright (c) 2014 Alexander Zolotarev <me@alex.bio> from Minsk, Belarus
+ Copyright (c) 2014 Alexander Borsuk <me@alex.bio> from Minsk, Belarus
 
  Permission is hereby granted, free of charge, to any person obtaining a copy
  of this software and associated documentation files (the "Software"), to deal
@@ -22,9 +22,9 @@
  SOFTWARE.
  *******************************************************************************/
 
-#include "../http_client.h"
-#include "../file_manager.h"
-#include "../logger.h"
+#include "src/http_client.h"
+#include "src/file_manager.h"
+#include "src/logger.h"
 
 #include <array>
 #include <vector>
